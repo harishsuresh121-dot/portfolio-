@@ -1,75 +1,98 @@
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-<title>MY PORTFOLIO</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Harish S — Information Technology student, full-stack developer and UI/UX enthusiast. Explore selected projects, technical skills and education.">
+  <meta name="theme-color" content="#0a1732">
+  <title>Harish S | Full-Stack Developer</title>
+  <style>
+    :root{color-scheme:light;--ink:#15213a;--muted:#536178;--paper:#f6f8fc;--white:#fff;--line:#dfe5ee;--blue:#254cbb;--cyan:#73e8d1;--navy:#091831;--shadow:0 18px 45px #1023470c;--radius:24px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:20px}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}button,a{touch-action:manipulation}a:focus-visible{outline:3px solid #3c79db;outline-offset:4px;border-radius:5px}.skip{position:absolute;top:-100px;left:12px;padding:12px;background:#fff;z-index:10}.skip:focus{top:12px}
+    .wrap{max-width:1140px;margin:0 auto;padding:0 28px}.nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:inline-flex;align-items:center;gap:11px;font-weight:850;letter-spacing:-.035em}.mark{display:grid;place-items:center;width:37px;height:37px;color:#fff;background:var(--navy);border-radius:12px;font-size:15px;letter-spacing:-.04em}.nav ul{display:flex;list-style:none;gap:29px;align-items:center;padding:0;margin:0;font-size:.87rem;font-weight:650;color:var(--muted)}.nav a:hover{color:var(--blue)}.nav .nav-cta{padding:9px 16px;border:1px solid var(--line);border-radius:12px;color:var(--ink);background:#fff}
+    .hero{background:radial-gradient(ellipse at 90% 20%,#1c4074 0,transparent 55%),linear-gradient(135deg,#08162d,#101f3a);color:#f7f9ff;overflow:hidden;border-radius:32px;position:relative;padding:70px 64px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:55px;align-items:center}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(#ffffff06 1px,transparent 1px),linear-gradient(90deg,#ffffff06 1px,transparent 1px);background-size:32px 32px;pointer-events:none;mask-image:linear-gradient(100deg,transparent,black)}.hero>*{position:relative}.eyebrow{font-size:.74rem;text-transform:uppercase;letter-spacing:.15em;font-weight:780;display:flex;align-items:center;gap:9px;color:var(--blue)}.hero .eyebrow{color:var(--cyan)}.dot{width:9px;height:9px;border-radius:50%;background:currentColor;display:inline-block}.hero h1{font-size:clamp(2.75rem,5.8vw,4.8rem);font-weight:850;letter-spacing:-.065em;line-height:1.04;margin:18px 0 22px}.hero h1 span{color:#81ead8}.hero p{color:#bfcce1;font-size:1.08rem;max-width:52ch;margin:0 0 30px}.actions{display:flex;flex-wrap:wrap;gap:12px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;border-radius:11px;font-size:.91rem;font-weight:750;transition:transform .18s,background .18s;min-height:46px}.btn:hover{transform:translateY(-2px)}.primary{background:#7de9d5;color:#102b33}.secondary{border:1px solid #ffffff35;color:#fff;background:#ffffff0a}.arrow{font-size:1.13em}.terminal{border:1px solid #88a5d333;background:#061226;border-radius:20px;box-shadow:0 24px 80px #0004;overflow:hidden}.term-head{display:flex;align-items:center;gap:6px;padding:15px;background:#10223d;border-bottom:1px solid #ffffff15}.term-head span{height:8px;width:8px;border-radius:50%}.term-head span:nth-child(1){background:#fb7f85}.term-head span:nth-child(2){background:#f3c977}.term-head span:nth-child(3){background:#74e1bb}.term-head small{margin-left:auto;color:#9fb5d1;font-family:monospace}.terminal pre{margin:0;padding:24px 22px;color:#d6e6ff;font-size:clamp(.78rem,1.3vw,.98rem);line-height:1.8;white-space:pre-wrap;overflow-wrap:anywhere;font-family:ui-monospace,Consolas,monospace}.term-key{color:#82efdd}.term-string{color:#fbd08b}.term-comment{color:#90aac8}.terminal-foot{padding:14px 20px;border-top:1px solid #ffffff15;color:#a9bdd6;font-size:.77rem;display:flex;justify-content:space-between;gap:8px}.terminal-foot b{color:#7de9d5}
+    .quick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:17px 0 0}.quick div{padding:18px 20px;background:var(--white);border:1px solid var(--line);border-radius:15px;box-shadow:var(--shadow)}.quick strong{display:block;font-size:.92rem}.quick span{font-size:.82rem;color:var(--muted)}
+    section.content{padding-top:76px}.section-top{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:24px}.section-top h2{margin:6px 0 0;font-size:clamp(1.9rem,3.8vw,3.1rem);letter-spacing:-.055em;line-height:1.12}.section-top p{max-width:42ch;color:var(--muted);font-size:.96rem;margin:0}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow);display:flex;flex-direction:column;min-width:0}.project-art{height:148px;border-radius:15px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;isolation:isolate;margin-bottom:21px}.project-art::before,.project-art::after{content:"";position:absolute;inset:0;background:linear-gradient(#ffffff1c 1px,transparent 1px),linear-gradient(90deg,#ffffff1c 1px,transparent 1px);background-size:22px 22px;z-index:-1}.project-art::after{inset:auto;width:170px;height:170px;border:1px solid #ffffff40;border-radius:40%;transform:rotate(30deg);right:-60px;bottom:-100px;background:transparent}.network{background:linear-gradient(130deg,#254cbb,#3675db)}.brief{background:linear-gradient(130deg,#6c42bd,#9b72d4)}.agro{background:linear-gradient(130deg,#15746a,#29977a)}.project-art svg{width:94px;height:94px;color:#fff;filter:drop-shadow(0 14px 14px #0002)}.number{position:absolute;top:11px;left:15px;color:#fff;font-size:.74rem;letter-spacing:.12em;font-weight:750}.label{font-size:.74rem;color:var(--blue);font-weight:740;text-transform:uppercase;letter-spacing:.08em}.card h3{font-size:1.32rem;margin:6px 0;letter-spacing:-.035em}.card p{font-size:.92rem;color:var(--muted);margin:4px 0 17px}.tags{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 18px;padding:0;list-style:none}.tags li{border:1px solid #dce5f2;border-radius:7px;padding:4px 9px;background:#f4f7fc;font-size:.74rem;font-weight:650;color:#38527b}.project-link{display:inline-flex;align-items:center;gap:7px;color:var(--blue);font-weight:750;font-size:.9rem;margin-top:auto;align-self:flex-start}.project-link:hover{text-decoration:underline;text-underline-offset:3px}.project-note{margin-top:auto;font-size:.82rem;color:var(--muted)}
+    .about-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}.about-grid .card{padding:28px}.about-grid h3{margin-top:0}.skill-set{padding:15px 0;border-top:1px solid var(--line)}.skill-set:first-of-type{border-top:0;padding-top:0}.skill-set h4{margin:0 0 10px;font-size:.87rem}.skill-set .tags{margin:0}.timeline{margin:0;padding:0;list-style:none}.timeline li{padding:0 0 20px 17px;border-left:2px solid #dce5f3;position:relative}.timeline li:last-child{padding-bottom:0}.timeline li:before{content:"";position:absolute;left:-6px;top:8px;width:9px;height:9px;border-radius:50%;background:#4476da}.timeline strong{display:block;font-size:.97rem}.timeline span{display:block;color:var(--muted);font-size:.83rem}.timeline span+span{margin-top:3px}.contact{margin:76px 0 28px;padding:38px 44px;background:var(--navy);color:white;border-radius:26px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}.contact .eyebrow{color:var(--cyan)}.contact h2{font-size:2rem;letter-spacing:-.05em;line-height:1.15;margin:8px 0}.contact p{color:#bfcce1;margin:0;font-size:.95rem}footer{padding:4px 0 26px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;color:var(--muted);font-size:.84rem}
+    @media(max-width:850px){.hero{padding:45px 34px;grid-template-columns:1fr;gap:30px}.terminal{max-width:520px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.section-top{align-items:start;flex-direction:column;gap:10px}.nav ul{gap:15px}.nav .nav-cta{display:none}}
+    @media(max-width:560px){.wrap{padding:0 16px}.nav{min-height:68px;gap:8px;flex-wrap:wrap;padding:10px 0}.nav ul{gap:15px;font-size:.8rem}.brand .mark{width:32px;height:32px}.hero{padding:32px 23px;border-radius:23px}.hero p{font-size:.96rem}.hero h1{font-size:clamp(2.7rem,13vw,3.5rem)}.quick{grid-template-columns:1fr;gap:8px}.quick div{padding:12px 16px}.grid,.about-grid{grid-template-columns:1fr}.card{padding:18px;border-radius:20px}.about-grid .card{padding:21px}.contact{padding:26px 22px;margin-top:55px}.section-top{margin-bottom:18px}section.content{padding-top:54px}.terminal pre{padding:19px 15px}.terminal-foot{padding:11px 15px}.nav ul a{padding:10px 0}.project-art{height:130px}.hero .btn{width:100%}.contact .actions{width:100%}.contact .btn{flex:1}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
 </head>
-
 <body>
-
-<h1 style="text-align:center;">MY PORTFOLIO</h1>
-<h3 style="text-align:right;">
-<nav>
-<a href="#"> Home  </a>
-&nbsp;&nbsp;&nbsp;
-<a href="#about"> About  </a>
-&nbsp;&nbsp;&nbsp;
-<a href="#Skills"> Skills</a>
-&nbsp;&nbsp;&nbsp;
-<a href="#Contact"> Contact</a>
-</nav>
-</h2>
-
-
-<section id="about">
-<h3>Hello, I'm Harish</h3>
-<h3>I'm a Full Stack Developer.</h3>
-<h3>Learning to build websites & mobile apps.</h3>
-
-<h3 style ="color: green;">My Skills Includes :</h3>
-<ol>
-<li>HTML</li>
-<li>CSS</li>
-<li>JS</li>
-<li>JAVA</li>
-<li>UI/UX</li>
-<li>ORACLE DB</li>
-</ol>
-</section>
-
-
-<section id="Skills">
-
-<h2>My Projects</h2>
-
-<h5 style ="color: blue;">CAREER CONNECT</h5>
-
-<p>Developed a LinkedIn style networking platform equipped with core social features including messaging,
-profile management, and a live social feed. Developed using Java, Oracle Database, JSP, Servlets, and modern
-web technologies to ensure a secure, scalable, and responsive architecture.</p>
-
-<h5 style ="color: blue;">AGROGUARD-AI</h5>
-
-<p>Developed an AI-powered smart agriculture system for plant disease and pest detection, affected-plant
-analysis, and severity assessment using computer vision. Integrated Python, OpenCV, YOLOv8, Oracle and
-ESP32-based relay control for intelligent pesticide spraying.</p>
-
-</section>
-
-
-<section id="Contact">
-<h2 style="text-align:right;">Contact Me </h2>
-<form style="text-align:right;">
-
-<label>Name </label>
-<input type = "text"id="name" name = "name"><br><br>
-<label>Email </label>
-
-<input type = "email"id="email" name = "email"><br><br>
-<label>Mobile </label>
-
-<input type = "text"id="number" name = "mobile"><br><br>
-<button type ="submit">Submit</button>
-</section>
-
-</form>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="wrap">
+    <header class="nav">
+      <a href="#main" class="brand" aria-label="Harish S, home"><span class="mark" aria-hidden="true">HS</span> Harish S</a>
+      <nav aria-label="Main navigation"><ul><li><a href="#work">Work</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li><li><a class="nav-cta" href="https://github.com/harishsuresh121-dot">GitHub ↗</a></li></ul></nav>
+    </header>
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-heading">
+        <div>
+          <div class="eyebrow"><span class="dot"></span> Information Technology · Coimbatore, India</div>
+          <h1 id="hero-heading">Building useful software with <span>clear design.</span></h1>
+          <p>I'm Harish S, a full-stack developer and UI/UX enthusiast studying B.Tech Information Technology at Karpagam Institute of Technology. I enjoy turning ideas into reliable, approachable digital experiences.</p>
+          <div class="actions"><a class="btn primary" href="#work">Explore my work <span class="arrow" aria-hidden="true">↓</span></a><a class="btn secondary" href="https://github.com/harishsuresh121-dot">View GitHub <span class="arrow" aria-hidden="true">↗</span></a></div>
+        </div>
+        <aside class="terminal" aria-label="Developer profile">
+          <div class="term-head"><span></span><span></span><span></span><small>profile.js</small></div>
+          <pre><span class="term-comment">// Always learning, always building.</span>
+<span class="term-key">const</span> developer = {
+  name: <span class="term-string">"Harish S"</span>,
+  focus: [
+    <span class="term-string">"Full-stack development"</span>,
+    <span class="term-string">"UI/UX design"</span>
+  ],
+  stack: [
+    <span class="term-string">"JavaScript"</span>, <span class="term-string">"Java"</span>,
+    <span class="term-string">"Node.js"</span>, <span class="term-string">"SQL"</span>
+  ],
+  learning: <span class="term-string">"SAP ABAP"</span>
+};</pre>
+          <div class="terminal-foot"><span>Based in Tamil Nadu, IN</span><b>2024–2028</b></div>
+        </aside>
+      </section>
+      <div class="quick" aria-label="Highlights"><div><strong>Full-stack development</strong><span>Web interfaces, APIs and databases</span></div><div><strong>UI/UX design</strong><span>Responsive layouts and Figma</span></div><div><strong>B.Tech Information Technology</strong><span>Karpagam Institute of Technology · CGPA 8.4</span></div></div>
+      <section class="content" id="work" aria-labelledby="work-heading">
+        <div class="section-top"><div><div class="eyebrow">01 / Selected work</div><h2 id="work-heading">Projects I've helped build.</h2></div><p>Practical projects spanning professional networking, AI-assisted tools and computer vision.</p></div>
+        <div class="grid">
+          <article class="card">
+            <div class="project-art network" aria-hidden="true"><span class="number">01 / WEB</span><svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="15" width="72" height="66" rx="10"/><path d="M12 30h72M32 64h34M32 72h24"/><circle cx="29" cy="47" r="7"/><path d="M45 44h22M45 51h15"/><circle cx="21" cy="23" r="1" fill="currentColor"/><circle cx="28" cy="23" r="1" fill="currentColor"/></svg></div>
+            <div class="label">Full-stack project</div><h3>CareerConnect</h3><p>A professional networking platform with feeds, connections, profiles, jobs and messaging. Originally built with Java Servlets and Oracle; the current version uses Node.js, Express and Supabase.</p>
+            <ul class="tags" aria-label="Technologies"><li>JavaScript</li><li>Express</li><li>Supabase</li><li>Vercel</li></ul><a class="project-link" href="https://github.com/harishsuresh121-dot/careerconnect">View repository <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="card">
+            <div class="project-art brief" aria-hidden="true"><span class="number">02 / PRODUCTIVITY</span><svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="20" y="12" width="56" height="72" rx="9"/><path d="M30 31l4 5 9-10M30 49l4 5 9-10M30 67l4 5 9-10M51 32h14M51 50h14M51 68h14"/></svg></div>
+            <div class="label">Collaborative project</div><h3>BriefReady</h3><p>Turns vague client requests into editable briefs, checklists and clarification questions. I contributed serverless APIs, validation, share storage and deployment.</p>
+            <ul class="tags" aria-label="Technologies"><li>React</li><li>TypeScript</li><li>Serverless APIs</li><li>Vercel</li></ul><a class="project-link" href="https://github.com/Vickyy-Ft/briefready">View repository <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="card">
+            <div class="project-art agro" aria-hidden="true"><span class="number">03 / AI &amp; IoT</span><svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M48 78V44M48 58C41 28 21 22 13 26c2 21 14 35 35 32M48 53c7-29 26-35 35-32-3 22-16 36-35 32"/><path d="M31 83h34M9 15v-5h17M87 15v-5H70M9 75v10h17M87 75v10H70"/></svg></div>
+            <div class="label">Academic prototype</div><h3>AgroGuard AI</h3><p>A plant health monitoring prototype using computer vision for disease and pest detection, with Python, OpenCV, Oracle and an ESP32-based relay system for spraying control.</p>
+            <ul class="tags" aria-label="Technologies"><li>Python</li><li>YOLOv8</li><li>OpenCV</li><li>ESP32</li></ul><span class="project-note">Academic project · source not linked</span>
+          </article>
+        </div>
+      </section>
+      <section class="content" id="about" aria-labelledby="about-heading">
+        <div class="section-top"><div><div class="eyebrow">02 / About me</div><h2 id="about-heading">A growing technical toolkit.</h2></div><p>I like learning how different technologies fit together, from interfaces and databases to application logic.</p></div>
+        <div class="about-grid">
+          <article class="card"><h3>Technical skills</h3>
+            <div class="skill-set"><h4>Programming &amp; frontend</h4><ul class="tags"><li>Java</li><li>JavaScript</li><li>Python</li><li>HTML</li><li>CSS</li><li>React</li></ul></div>
+            <div class="skill-set"><h4>Backend &amp; databases</h4><ul class="tags"><li>Node.js</li><li>Express</li><li>SQL</li><li>Oracle</li><li>MySQL</li><li>Supabase</li></ul></div>
+            <div class="skill-set"><h4>Design &amp; developer tools</h4><ul class="tags"><li>Figma</li><li>Git / GitHub</li><li>Docker</li><li>Vercel</li></ul></div>
+          </article>
+          <article class="card"><h3>Education &amp; learning</h3><ul class="timeline">
+            <li><strong>Karpagam Institute of Technology</strong><span>B.Tech Information Technology · 2024–2028</span><span>CGPA: 8.4</span><span>Coimbatore, Tamil Nadu</span></li>
+            <li><strong>Human Computer Interaction</strong><span>NPTEL · Certification</span></li>
+            <li><strong>Introduction to SQL &amp; Prompt Engineering</strong><span>Simplilearn · Certifications</span></li>
+            <li><strong>Currently learning SAP ABAP</strong><span>Enterprise development and data processing</span></li>
+            <li><strong>Languages &amp; interests</strong><span>English, Tamil · Exploring AI tools and models</span></li>
+          </ul></article>
+        </div>
+      </section>
+      <section id="contact" class="contact" aria-labelledby="contact-heading"><div><div class="eyebrow">03 / Get in touch</div><h2 id="contact-heading">Let's connect.</h2><p>Find my code on GitHub or get in touch through LinkedIn.</p></div><div class="actions"><a class="btn primary" href="https://www.linkedin.com/in/harish-s-b8b29b331/">LinkedIn <span aria-hidden="true">↗</span></a><a class="btn secondary" href="https://github.com/harishsuresh121-dot">GitHub <span aria-hidden="true">↗</span></a></div></section>
+    </main>
+    <footer><span>© 2026 Harish S</span><span>Designed for clarity · Built with HTML &amp; CSS</span></footer>
+  </div>
 </body>
 </html>
