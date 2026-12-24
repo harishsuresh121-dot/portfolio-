@@ -38,6 +38,19 @@
     @media(max-width:480px){.case-card{padding:15px;border-radius:19px;gap:17px}.case-media{padding:10px}.case-media figcaption{font-size:.69rem}.case-copy{padding:0 4px}.case-details{gap:9px}.case-links{gap:6px 14px}.nav ul{gap:12px}.hero h1{font-size:clamp(2.5rem,11.1vw,3.4rem)}}
     @media(prefers-color-scheme:dark){:root{color-scheme:dark;--ink:#e6edf9;--muted:#afbed6;--paper:#0b1529;--white:#142139;--line:#2e405d;--blue:#93b9ff;--navy:#071225;--shadow:0 12px 32px #0002}.nav .nav-cta{background:#142139}.mark{background:#284669}.tags li{background:#1b304b;border-color:#3a536f;color:#b9d2fc}.skill-set h4,.case-details dt{color:var(--ink)}.timeline li{border-color:#3a536f}.skip{color:#142139}.career-media{background:#203b34}.brief-media{background:#2c2948}.agro-media{background:#203b34}.case-media figcaption{color:#d4e2ed}.case-details div{border-color:#769dde}.screen-link{border-color:#ffffff22}.hero{border:1px solid #293d5e}.contact{border:1px solid var(--line)}}
     @media print{body{background:#fff;color:#10213b}.wrap{max-width:none;padding:0}.nav,.terminal,.actions,.case-links,footer,.contact{display:none!important}.hero{background:#fff;color:#10213b;padding:0;border-radius:0;display:block;border:0}.hero h1 span,.hero .eyebrow,.hero p{color:#10213b}.hero h1{font-size:30pt}.quick{box-shadow:none}.case-card,.card,.quick div{box-shadow:none;break-inside:avoid;background:#fff;border-color:#dfe5ee}.case-media{display:none}.case-card{display:block;padding:15px}.case-copy h3{font-size:18pt}.case-copy p,.case-details dd,.section-top p,.timeline span,.quick span{color:#46546b}.case-details dt,.flow,.card h3,.skill-set h4,.section-top h2,.quick strong{color:#10213b}.tags li{color:#10213b;background:#fff;border-color:#dfe5ee}section.content{padding-top:18px}.about-grid{display:block}.about-grid .card{margin-bottom:10px}}
+
+    .campus-media{background:#fff0e3}
+    .campus-visual{border-radius:13px;background:linear-gradient(145deg,#6b2811,#a33e14 58%,#c95519);padding:22px;color:#fff3e8;min-height:310px;display:flex;flex-direction:column;justify-content:center;gap:14px;box-shadow:0 12px 25px #74320d1c}
+    .campus-kicker{font-size:.66rem;letter-spacing:.13em;font-weight:800;color:#ffdfc2}
+    .campus-title{font-size:1.42rem;font-weight:820;letter-spacing:-.045em;line-height:1.2;margin:3px 0 0}
+    .campus-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+    .campus-tile{display:flex;flex-direction:column;gap:4px;border:1px solid #fff5e538;background:#fff2df16;border-radius:11px;padding:12px;min-width:0}
+    .campus-tile svg{width:28px;height:28px;color:#ffcf9a;margin-bottom:2px;flex:none}
+    .campus-tile strong{font-size:.84rem;line-height:1.2;color:#fff}
+    .campus-tile span{font-size:.7rem;line-height:1.35;color:#ffe3cf;overflow-wrap:anywhere}
+    .campus-caption{font-size:.71rem;color:#ffe3cf;font-weight:600;line-height:1.4}
+    @media(max-width:480px){.campus-visual{padding:15px;gap:12px;min-height:0}.campus-tile{padding:10px}.campus-tile strong{font-size:.79rem}.campus-title{font-size:1.25rem}}
+    @media(prefers-color-scheme:dark){.campus-media{background:#3d2c26}}
   </style>
 </head>
 <body>
@@ -75,7 +88,7 @@
       </section>
       <div class="quick" aria-label="Highlights"><div><strong>Full-stack development</strong><span>Web interfaces, APIs and databases</span></div><div><strong>UI/UX design</strong><span>Responsive layouts and Figma</span></div><div><strong>B.Tech Information Technology</strong><span>Karpagam Institute of Technology · CGPA 8.4</span></div></div>
       <section class="content" id="work" aria-labelledby="work-heading">
-        <div class="section-top"><div><div class="eyebrow">01 / Selected work</div><h2 id="work-heading">Projects I've helped build.</h2></div><p>Practical projects spanning professional networking, AI-assisted tools and computer vision.</p></div>
+        <div class="section-top"><div><div class="eyebrow">01 / Selected work</div><h2 id="work-heading">Projects I've helped build.</h2></div><p>Practical projects spanning professional networking, AI-assisted tools, campus food concepts and computer vision.</p></div>
 
         <div class="case-list">
           <article class="case-card" aria-labelledby="career-heading">
@@ -120,6 +133,34 @@
               <div class="case-links"><a class="project-link" href="https://github.com/Vickyy-Ft/briefready">Source repository ↗</a><a class="project-link" href="https://github.com/Vickyy-Ft/briefready/blob/master/docs/CONTRIBUTIONS.md">Contribution record ↗</a></div>
             </div>
           </article>
+          <article class="case-card" aria-labelledby="campus-heading">
+            <figure class="case-media campus-media">
+              <div class="campus-visual" aria-label="Illustration of the four campus food prototype modules">
+                <div><span class="campus-kicker">CAMPUS FOOD EXPERIENCE · CONCEPT</span><div class="campus-title">Smarter campus food.</div></div>
+                <div class="campus-tiles">
+                  <div class="campus-tile"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="9" r="3"/><circle cx="25" cy="9" r="3"/><circle cx="16" cy="23" r="4"/><path d="M7 12l7 8m11-8-7 8M10 9h12"/></svg><strong>MessMate</strong><span>Hostel pooling &amp; meal ratings</span></div>
+                  <div class="campus-tile"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="7" width="24" height="19" rx="4"/><path d="M4 11h24m-10 8h10M7 7l14-4 1 4"/><circle cx="22" cy="19" r="1"/></svg><strong>Budget Buddy</strong><span>Food budget planning</span></div>
+                  <div class="campus-tile"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="16" r="6"/><path d="M16 2v5m0 18v5M2 16h5m18 0h5M6 6l4 4m12 12 4 4m0-20-4 4M10 22l-4 4"/></svg><strong>Campus Dineout</strong><span>Shared tables &amp; group offers</span></div>
+                  <div class="campus-tile"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 15l8-7 8 7M4 15v12h12V15m-8 12v-7h4v7M19 19h9m-3-3 3 3-3 3M21 27h8V10h-8"/></svg><strong>Home2Campus</strong><span>Home-to-campus lunch delivery</span></div>
+                </div>
+                <span class="campus-caption">Prototype features · illustrative, not live order or pilot data</span>
+              </div>
+              <figcaption><span class="media-label">03 / PROJECT CONCEPT</span><span>Illustrated module overview, not a product screenshot</span></figcaption>
+            </figure>
+            <div class="case-copy">
+              <div class="label">Challenge prototype · Campus food &amp; product design</div>
+              <h3 id="campus-heading">Swiggy Campus Food for Thought</h3>
+              <p class="case-intro">A student-focused campus food experience exploring convenient, affordable ordering and dining. The prototype brings together four concepts for hostel residents and day scholars.</p>
+              <dl class="case-details">
+                <div><dt>What it explores</dt><dd>Reducing the friction of food ordering on a student budget, improving meal choices, and coordinating shared orders and dining.</dd></div>
+                <div><dt>Four prototype modules</dt><dd>MessMate combines hostel food ratings with order pooling; Budget Buddy plans food spending; Campus Dineout explores shared tables and group offers; Home2Campus proposes delivery of forgotten lunch from home to campus.</dd></div>
+                <div><dt>Design focus</dt><dd>Clear student-friendly interfaces, budget-aware recommendations and streamlined group coordination.</dd></div>
+              </dl>
+              <div class="flow" aria-label="Simplified concept flow"><span>Student needs</span><b aria-hidden="true">→</b><span>Food &amp; budget choices</span><b aria-hidden="true">→</b><span>Shared or individual plan</span></div>
+              <ul class="tags" aria-label="Project focus"><li>Product design</li><li>UI/UX</li><li>Web prototype</li><li>Campus food</li></ul>
+              <p class="small-note">Concept prototype for a student challenge; not an official Swiggy product or a live delivery service.</p>
+            </div>
+          </article>
           <article class="case-card" aria-labelledby="agro-heading">
             <figure class="case-media agro-media">
               <div class="agro-visual" role="img" aria-label="Conceptual diagram: camera image enters computer vision model, detections appear on dashboard and operator controls ESP32 relay">
@@ -127,7 +168,7 @@
                 <span class="diagram-kicker">PLANT HEALTH PROTOTYPE</span>
                 <div class="diagram-steps" aria-hidden="true"><span>Camera input</span><i>↓</i><span>YOLOv8 detection</span><i>↓</i><span>Dashboard · ESP32 relay</span></div>
               </div>
-              <figcaption><span class="media-label">03 / PROJECT CONCEPT</span><span>Illustrative workflow, not a screenshot</span></figcaption>
+              <figcaption><span class="media-label">04 / PROJECT CONCEPT</span><span>Illustrative workflow, not a screenshot</span></figcaption>
             </figure>
             <div class="case-copy">
               <div class="label">Academic prototype · Computer vision &amp; IoT</div>
