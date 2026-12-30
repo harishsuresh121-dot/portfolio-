@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Harish S — Information Technology student, full-stack developer and UI/UX enthusiast. Explore selected projects, technical skills and education.">
+  <meta name="description" content="Harish S — Information Technology student, full-stack developer and UI/UX enthusiast. Explore DOCVIEWER, CareerConnect, BriefReady, technical skills and education.">
   <meta name="theme-color" content="#102c36">
   <link rel="canonical" href="https://harishsuresh121-dot.github.io/portfolio-/">
   <meta property="og:type" content="website">
@@ -31,6 +31,12 @@ section.content{padding-top:78px}.section-top{display:flex;align-items:end;justi
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.case-card:hover,.btn:hover,.screen-link:hover img{transform:none}}
 @media(prefers-reduced-motion:no-preference){.hero .dot{animation:pulse 3s ease-in-out infinite}}
 @media print{:root{color-scheme:light;--bg:#fff;--surface:#fff;--ink:#102c36;--muted:#42575e;--line:#d9e2dd;--accent:#126a5d;--badge:#fff}.wrap{padding:0;max-width:none}.nav,.signal-panel,.actions,.hero-note,.case-links,.case-media,footer,.contact{display:none!important}.hero{display:block;padding:0;border:0;background:white;color:var(--ink);margin:0}.hero::before{display:none}.hero h1{font-size:30pt}.hero h1 span,.hero p,.hero .eyebrow{color:var(--ink)}.case-card,.card,.quick div,.credential{break-inside:avoid;box-shadow:none;background:#fff}.case-card{display:block;padding:12px}.case-copy h3{font-size:18pt}section.content{padding-top:18px}.about-grid{display:block}.about-grid .card{margin-bottom:10px}.credential-grid{display:grid;grid-template-columns:repeat(3,1fr)}}
+
+.work-index{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0 0 24px}.work-index a{display:grid;gap:3px;min-width:0;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);transition:border-color .2s,background .2s}.work-index a:hover{border-color:var(--accent);background:var(--badge)}.work-index small{color:var(--accent);font-size:.66rem;letter-spacing:.1em;font-weight:800}.work-index strong{font-size:.9rem;line-height:1.3}.work-index span{color:var(--muted);font-size:.75rem}.doc-media{background:#e6eee9}.doc-visual{position:relative;isolation:isolate;overflow:hidden;display:grid;gap:16px;align-content:center;min-height:320px;padding:22px;border-radius:10px;color:#eaf6ef;background:#122f37}.doc-visual::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 80% 10%,#2b756b,transparent 64%),linear-gradient(90deg,#e6efde09 1px,transparent 1px),linear-gradient(#e6efde09 1px,transparent 1px);background-size:auto,22px 22px,22px 22px}.doc-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:.69rem;font-weight:800;letter-spacing:.08em}.doc-head span:last-child{color:#d8ef9c;border:1px solid #d8ef9c65;padding:4px 8px;border-radius:20px}.doc-files{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}.doc-files span{display:grid;gap:7px;justify-items:center;padding:14px 3px;background:#ffffff0b;border:1px solid #ffffff24;border-radius:8px;font-size:.71rem;font-weight:750}.doc-files svg{width:22px;height:27px;color:#b6d8cc}.doc-engine{position:relative;display:flex;align-items:center;gap:10px;padding:13px;border-radius:9px;border:1px solid #d8ef9c60;background:#b4efab15}.doc-engine svg{flex:none;width:30px;height:30px;color:#d8ef9c}.doc-engine strong,.doc-engine small{display:block}.doc-engine strong{font-size:.85rem}.doc-engine small{font-size:.7rem;color:#b9d4cc}.doc-result{display:flex;gap:8px;flex-wrap:wrap}.doc-result span{border:1px solid #e2f4ed2e;border-radius:6px;padding:5px 9px;font-size:.67rem;font-weight:700;color:#cbdfd9}.doc-proof{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 12px}.doc-proof div{border:1px solid var(--line);border-radius:9px;padding:10px;background:var(--bg)}.doc-proof strong,.doc-proof span{display:block}.doc-proof strong{font-size:1.1rem;letter-spacing:-.04em;color:var(--accent)}.doc-proof span{font-size:.72rem;color:var(--muted)}.doc-proof+ .small-note{margin-top:-4px}
+@media(max-width:800px){.work-index{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:580px){.work-index{gap:8px}.work-index a{padding:11px 12px}.doc-visual{padding:15px;min-height:270px}.doc-files span{font-size:.66rem;padding:10px 2px}.doc-proof div{padding:8px}}
+@media(prefers-color-scheme:dark){.doc-media{background:#243e36}}
+@media print{.work-index{display:none}}
 </style>
 </head>
 <body>
@@ -58,15 +64,45 @@ section.content{padding-top:78px}.section-top{display:flex;align-items:end;justi
       </section>
       <div class="quick" aria-label="Highlights"><div><i>01 / ENGINEERING</i><strong>Full-stack development</strong><span>Web interfaces, APIs and databases</span></div><div><i>02 / PRODUCT DESIGN</i><strong>UI/UX design</strong><span>Responsive layouts and Figma</span></div><div><i>03 / EDUCATION</i><strong>B.Tech Information Technology</strong><span>Karpagam Institute of Technology · CGPA 8.4</span></div></div>
       <section class="content" id="work" aria-labelledby="work-heading">
-        <div class="section-top"><div><div class="eyebrow">01 / Selected work</div><h2 id="work-heading">Selected engineering work.</h2></div><p>Practical projects spanning professional networking, AI-assisted tools and computer vision.</p></div>
+        <div class="section-top"><div><div class="eyebrow">01 / Selected work</div><h2 id="work-heading">Selected engineering work.</h2></div><p>Four projects spanning document processing, professional networking, AI-assisted tools and computer vision.</p></div>
 
+        <nav class="work-index" aria-label="Jump to a project">
+          <a href="#docviewer-heading"><small>01 / LATEST</small><strong>DOCVIEWER</strong><span>Offline document tools</span></a>
+          <a href="#career-heading"><small>02 / FULL-STACK</small><strong>CareerConnect</strong><span>Professional network</span></a>
+          <a href="#brief-heading"><small>03 / COLLABORATION</small><strong>BriefReady</strong><span>Client brief review</span></a>
+          <a href="#agro-heading"><small>04 / PROTOTYPE</small><strong>AgroGuard AI</strong><span>Computer vision &amp; IoT</span></a>
+        </nav>
         <div class="case-list">
+          <article class="case-card" aria-labelledby="docviewer-heading">
+            <figure class="case-media doc-media">
+              <div class="doc-visual" role="img" aria-label="Illustrated DOCVIEWER architecture: documents are read or converted by local processing engines, with export to device storage">
+                <div class="doc-head"><span>DOCVIEWER / PROCESSING FLOW</span><span>ON-DEVICE</span></div>
+                <div class="doc-files" aria-hidden="true"><span><svg viewBox="0 0 24 30" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 1h12l6 6v22H3zM15 1v7h6M7 15h10M7 20h10M7 25h6"/></svg>PDF</span><span><svg viewBox="0 0 24 30" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 1h12l6 6v22H3zM15 1v7h6M7 15h10M7 20h10M7 25h6"/></svg>DOCX</span><span><svg viewBox="0 0 24 30" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 1h12l6 6v22H3zM15 1v7h6M7 15h10M7 20h10M7 25h6"/></svg>XLSX</span><span><svg viewBox="0 0 24 30" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 1h12l6 6v22H3zM15 1v7h6M7 15h10M7 20h10M7 25h6"/></svg>PPTX</span></div>
+                <div class="doc-engine"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="7" y="7" width="18" height="18" rx="4"/><rect x="12" y="12" width="8" height="8" rx="1"/><path d="M11 2v5m5-5v5m5-5v5M11 25v5m5-5v5m5-5v5M2 11h5m-5 5h5m-5 5h5m18-10h5m-5 5h5m-5 5h5"/></svg><div><strong>Local processing engine</strong><small>Conversion · OCR · Font handling</small></div></div>
+                <div class="doc-result"><span>Editable exports</span><span>PDF tools</span><span>Local file storage</span></div>
+              </div>
+              <figcaption><span class="media-label">01 / ARCHITECTURE</span><span>Illustrated processing flow</span></figcaption>
+            </figure>
+            <div class="case-copy">
+              <div class="label">Latest project · Document productivity</div>
+              <h3 id="docviewer-heading">DOCVIEWER</h3>
+              <p class="case-intro">A mobile-first document reader, converter and file manager designed to process documents locally, with offline-first access and no required account.</p>
+              <dl class="case-details">
+                <div><dt>What it solves</dt><dd>View and convert common office documents, manage PDFs, and extract text without uploading personal files to a conversion service.</dd></div>
+                <div><dt>Engineering focus</dt><dd>Browser-side PDF and Office conversion, English/Tamil OCR, font import and embedding, IndexedDB storage, and batch processing.</dd></div>
+              </dl>
+              <div class="doc-proof" aria-label="Documented QA results, December 29, 2026"><div><strong>70 / 70</strong><span>Unit &amp; regression tests</span></div><div><strong>33 / 33</strong><span>Offline functional checks</span></div></div>
+              <p class="small-note">Results from the Dec 29 project QA report. Native-device testing and broad document fidelity validation remain in progress.</p>
+              <ul class="tags" aria-label="Technologies"><li>React</li><li>Vite</li><li>Capacitor</li><li>IndexedDB</li><li>PDF.js</li><li>WebAssembly</li></ul>
+              <div class="case-links"><a class="project-link" href="https://github.com/harishsuresh121-dot/DOCVIEWER">Source repository ↗</a><a class="project-link" href="https://github.com/harishsuresh121-dot/DOCVIEWER/blob/1539cad4e866e206a47b930e30459bfec63b42d9/OPTIMIZATION_QA_REPORT.md">QA report ↗</a><a class="project-link" href="https://docviewer-app.vercel.app/">Web app ↗</a></div>
+            </div>
+          </article>
           <article class="case-card featured" aria-labelledby="career-heading">
             <figure class="case-media career-media">
               <a class="screen-link" href="https://github.com/harishsuresh121-dot/careerconnect/blob/main/docs/screenshots/01-landing.png" aria-label="View CareerConnect landing page screenshot">
                 <img src="https://raw.githubusercontent.com/harishsuresh121-dot/careerconnect/main/docs/screenshots/01-landing.png" width="1024" height="640" alt="CareerConnect landing page showing its professional networking introduction and sample feed" loading="lazy" decoding="async" referrerpolicy="no-referrer">
               </a>
-              <figcaption><span class="media-label">01 / PRODUCT SCREENSHOT</span><span>CareerConnect landing page</span></figcaption>
+              <figcaption><span class="media-label">02 / PRODUCT SCREENSHOT</span><span>CareerConnect landing page</span></figcaption>
             </figure>
             <div class="case-copy">
               <div class="label">Featured project · Full-stack web application</div>
@@ -87,7 +123,7 @@ section.content{padding-top:78px}.section-top{display:flex;align-items:end;justi
               <a class="screen-link" href="https://github.com/Vickyy-Ft/briefready/blob/master/docs/screenshots/conflict-review-light.png" aria-label="View BriefReady requirement review screenshot">
                 <img src="https://raw.githubusercontent.com/Vickyy-Ft/briefready/master/docs/screenshots/conflict-review-light.png" width="1440" height="1100" alt="BriefReady displays exact source quotes and conflicting requirements side by side using a sample client request" loading="lazy" decoding="async" referrerpolicy="no-referrer">
               </a>
-              <figcaption><span class="media-label">02 / PRODUCT SCREENSHOT</span><span>BriefReady evidence review</span></figcaption>
+              <figcaption><span class="media-label">03 / PRODUCT SCREENSHOT</span><span>BriefReady evidence review</span></figcaption>
             </figure>
             <div class="case-copy">
               <div class="label">Collaborative project · Developer tools</div>
@@ -110,7 +146,7 @@ section.content{padding-top:78px}.section-top{display:flex;align-items:end;justi
                 <span class="diagram-kicker">PLANT HEALTH PROTOTYPE</span>
                 <div class="diagram-steps" aria-hidden="true"><span>Camera input</span><i>↓</i><span>YOLOv8 detection</span><i>↓</i><span>Dashboard · ESP32 relay</span></div>
               </div>
-              <figcaption><span class="media-label">03 / PROJECT CONCEPT</span><span>Illustrative workflow, not a screenshot</span></figcaption>
+              <figcaption><span class="media-label">04 / PROJECT CONCEPT</span><span>Illustrative workflow, not a screenshot</span></figcaption>
             </figure>
             <div class="case-copy">
               <div class="label">Academic prototype · Computer vision &amp; IoT</div>
@@ -132,7 +168,7 @@ section.content{padding-top:78px}.section-top{display:flex;align-items:end;justi
           <article class="card"><h3>Technical skills</h3>
             <div class="skill-set"><h4>Programming &amp; frontend</h4><ul class="tags"><li>Java</li><li>JavaScript</li><li>Python</li><li>HTML</li><li>CSS</li><li>React</li></ul></div>
             <div class="skill-set"><h4>Backend &amp; databases</h4><ul class="tags"><li>Node.js</li><li>Express</li><li>SQL</li><li>Oracle</li><li>MySQL</li><li>Supabase</li></ul></div>
-            <div class="skill-set"><h4>Design &amp; developer tools</h4><ul class="tags"><li>Figma</li><li>Git / GitHub</li><li>Docker</li><li>Vercel</li></ul></div>
+            <div class="skill-set"><h4>Design &amp; developer tools</h4><ul class="tags"><li>Figma</li><li>Git / GitHub</li><li>Docker</li><li>Vercel</li><li>Capacitor</li></ul></div>
           </article>
           <article class="card"><h3>Education &amp; learning</h3><ul class="timeline">
             <li><strong>Karpagam Institute of Technology</strong><span>B.Tech Information Technology · 2024–2028</span><span>CGPA: 8.4</span><span>Coimbatore, Tamil Nadu</span></li>
