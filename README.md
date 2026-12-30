@@ -5,12 +5,13 @@ A responsive personal portfolio showcasing selected engineering projects, techni
 **Website:** [harishsuresh121-dot.github.io/portfolio-/](https://harishsuresh121-dot.github.io/portfolio-/)
 
 ## Featured work
+- [DOCVIEWER](https://github.com/harishsuresh121-dot/DOCVIEWER) — offline-first document reader, converter, OCR and file manager. [Documented QA results](https://github.com/harishsuresh121-dot/DOCVIEWER/blob/1539cad4e866e206a47b930e30459bfec63b42d9/OPTIMIZATION_QA_REPORT.md).
 - [CareerConnect](https://github.com/harishsuresh121-dot/careerconnect) — professional networking platform, now built with Node.js, Express and Supabase.
 - [BriefReady](https://github.com/Vickyy-Ft/briefready) — collaborative client-brief review tool; my contributions include API development, input validation, share storage and deployment.
 - AgroGuard AI — academic computer vision and IoT prototype for plant health monitoring.
 
 ## Highlights
-- Recruiter-focused project case studies with architecture, testing, and contribution links.
+- Four recruiter-focused project case studies with project navigation, architecture, testing, and contribution links.
 - Verified SQL Associate certification (DataCamp, December 2026), alongside NPTEL and Simplilearn credentials.
 - Responsive editorial design with animated developer monogram, automatic light/dark appearance, and reduced-motion support.
 
